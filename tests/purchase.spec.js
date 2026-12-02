@@ -30,7 +30,7 @@ await add.confirm()
 })
 
 
-test.only('9.  Login with valid credentials -> Select a product under Monitors-> Add to Cart -> Click "ok" on the popup -> Add details -> Purchase',async({page})=>{
+test('9.  Login with valid credentials -> Select a product under Monitors-> Add to Cart -> Click "ok" on the popup -> Add details -> Purchase',async({page})=>{
     const usernamevalue=credentials.validusername
 const passwordvalue=credentials.validpassword
 const name=credentials.purchasename
