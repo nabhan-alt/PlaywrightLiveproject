@@ -10,3 +10,9 @@ assertionwhenloggedout(){
      expect(this.page).toHaveURL('https://www.demoblaze.com/index.html')
 }
 }
+
+
+
+
+
+

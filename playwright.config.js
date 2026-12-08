@@ -34,7 +34,7 @@ export default defineConfig({
     trace: 'on-first-retry',
     screenshot:'on',
     video:'on',
-    headless:true
+    headless:false,launchOptions:{slowMo:1000}
   },
 
   /* Configure projects for major browsers */
